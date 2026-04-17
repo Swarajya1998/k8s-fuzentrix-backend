@@ -23,7 +23,7 @@ spec:
         image: swarajyadoc/fuzentrix-backend:v1.0
 
         ports:
-        - containerPort: 8080 
+        - containerPort: 8081
 
         resources:
           requests:
